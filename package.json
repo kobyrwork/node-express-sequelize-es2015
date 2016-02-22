@@ -4,9 +4,9 @@
   "description": "API server boilerplate using Node/Express/Sequelize",
   "main": "index.js",
   "scripts": {
-    "start": "npm run apidoc && npm run clusters",
+    "start": "node init && npm run apidoc && npm run clusters",
     "clusters": "babel-node clusters.js",
-    "dev": "better-npm-run dev",
+    "dev": "node init && better-npm-run dev",
     "lint": "eslint .",
     "lint:fix": "npm run lint -- --fix",
     "test": "NODE_ENV=test mocha test/**/*.js",
